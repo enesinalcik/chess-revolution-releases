@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="1450" viewBox="0 0 1200 1450">
+<rect width="1200" height="1450" fill="#111216"/>
+<text x="600" y="92" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="bold" fill="#cda668">CHESS: REVOLUTION</text>
+<text x="600" y="145" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" fill="#cec2ab">ANDROID APK DOWNLOAD</text>
+<path d="M110 190H1090" stroke="#695234" stroke-width="3"/>
+<rect x="120" y="235" width="960" height="960" rx="30" fill="#cda668"/>
+<rect x="135" y="250" width="930" height="930" rx="24" fill="#f8f4e8"/>
+<image x="150" y="265" width="900" height="900" preserveAspectRatio="none" xlink:href="https://api.qrserver.com/v1/create-qr-code/?size=900x900&amp;ecc=H&amp;color=19191c&amp;bgcolor=f8f4e8&amp;data=https%3A%2F%2Fgithub.com%2Fenesinalcik%2Fchess-revolution-releases%2Freleases%2Flatest%2Fdownload%2FChess_Revolution.apk"/>
+<circle cx="600" cy="715" r="118" fill="#f8f4e8" stroke="#cda668" stroke-width="10"/>
+<image x="510" y="625" width="180" height="180" preserveAspectRatio="xMidYMid meet" xlink:href="https://raw.githubusercontent.com/enesinalcik/chess-revolution/main/android/app/src/main/ic_launcher-playstore.png"/>
+<path d="M110 1220H1090" stroke="#695234" stroke-width="3"/>
+<text x="600" y="1280" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#cda668">SCAN TO DOWNLOAD</text>
+<text x="600" y="1330" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#cec2ab">Your device may ask you to confirm the APK download.</text>
+<text x="600" y="1390" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#969187">chessrevo.com</text>
+</svg>
