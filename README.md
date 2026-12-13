@@ -14,3 +14,9 @@ This repository hosts official Android APK release assets.
 - After creating a release, verify that the stable endpoint resolves to the newly published APK and that the downloaded file size/checksum matches the uploaded asset.
 - Do not publish a release or change production distribution without explicit release approval from Enes. Building an APK does not itself authorize publishing it.
 - Do not remove previous release assets as part of an update.
+
+## Branded download QR artwork
+
+- Hosted SVG artwork: `assets/android-download-qr.svg`
+- Public artwork URL: `https://raw.githubusercontent.com/enesinalcik/chess-revolution-releases/main/assets/android-download-qr.svg`
+- The artwork encodes the stable APK endpoint above. Its QR matrix and logo are currently loaded from external image URLs; for production website integration, prefer replacing these remote image references with a self-contained/static QR asset and verify physical-device scanning.
