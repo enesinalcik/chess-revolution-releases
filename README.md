@@ -1,22 +1,18 @@
 # Chess: Revolution Android APK Releases
 
-This repository hosts official Android APK release assets.
+This repository hosts the current official Android APK release for **Chess: Revolution**.
 
-## Mandatory APK asset naming and publishing rule
+## Official APK Naming & Distribution Standard
 
-- Every newly built Android APK intended for public direct download must be attached to a **new GitHub Release** in this repository.
-- The release asset filename must always be exactly: `Chess_Revolution.apk`.
-- Use a distinct version tag/release for every app version (for example, `v2.1.4`). Never overwrite or delete older releases; retain release history for rollback and traceability.
-- Before publishing, verify the APK's `applicationId`, `versionName`, and `versionCode` against the build and release notes.
-- The stable download endpoint is:
-  `https://github.com/enesinalcik/chess-revolution-releases/releases/latest/download/Chess_Revolution.apk`
-- Website buttons and QR codes must use only this stable endpoint, never a version-specific asset URL.
-- After creating a release, verify that the stable endpoint resolves to the newly published APK and that the downloaded file size/checksum matches the uploaded asset.
-- Do not publish a release or change production distribution without explicit release approval from Enes. Building an APK does not itself authorize publishing it.
-- Do not remove previous release assets as part of an update.
+- **Filename Format:** `Chess_Revolution_v<versionName>_vc<versionCode>.apk`
+  - Current release: **`Chess_Revolution_v2.1.3_vc6.apk`** (`versionName: 2.1.3`, `versionCode: 6`, `applicationId: com.enes.chessrevolution`)
+  - Future pattern example: `Chess_Revolution_v2.1.4_vc7.apk`
+- **GitHub Release Tag:** Matches `v<versionName>` (e.g., `v2.1.3`).
+- **Single Active APK Policy:** Only the currently approved APK release is retained in GitHub Releases. Once a new release asset is uploaded and download-verified (size + SHA-256), older APK releases and tags are removed so old APK download URLs no longer serve outdated builds.
+- **Website & QR Resolution:** The web download button (`https://www.chessrevo.com/`) queries `https://api.github.com/repos/enesinalcik/chess-revolution-releases/releases/latest` and links directly to the versioned `.apk` asset (`browser_download_url`). Both the fallback manifest (`version-manifest.json`) and the ECC-H QR artwork target the exact versioned release URL (`https://github.com/enesinalcik/chess-revolution-releases/releases/download/v2.1.3/Chess_Revolution_v2.1.3_vc6.apk`).
+- **Preservation:** Source code, legal repositories, and main repository Git history are preserved independently and never deleted during release cleanup.
 
-## Branded download QR artwork
+## Branded Download QR Artwork
 
-- Hosted SVG artwork: `assets/android-download-qr.svg`
-- Public artwork URL: `https://raw.githubusercontent.com/enesinalcik/chess-revolution-releases/main/assets/android-download-qr.svg`
-- The artwork encodes the stable APK endpoint above. Its QR matrix and logo are currently loaded from external image URLs; for production website integration, prefer replacing these remote image references with a self-contained/static QR asset and verify physical-device scanning.
+- Hosted SVG artwork: `assets/android-download-qr.svg` (self-contained ECC-H SVG with obsidian/gold frame and centered app emblem).
+- Current encoded target: `https://github.com/enesinalcik/chess-revolution-releases/releases/download/v2.1.3/Chess_Revolution_v2.1.3_vc6.apk`
